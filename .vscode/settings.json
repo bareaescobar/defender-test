@@ -1,0 +1,12 @@
+{
+  "idf.currentSetup": "C:/Espressif/frameworks/esp-idf-v5.3.1/",
+  "idf.customExtraVars": {},
+  "clangd.path": "C:\\Espressif\\tools\\esp-clang\\esp-20.1.1_20250829\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=**",
+    "--compile-commands-dir=c:\\Users\\zetou\\OneDrive\\PROYECTOS\\PlasticLAB.eu\\Proyectos\\The Defender\\DBR - CODE REPO\\plasticlab-defender\\CODE\\ESP-CAM-F3\\build"
+  ],
+  "idf.flashType": "JTAG",
+  "idf.portWin": "COM9"
+}
